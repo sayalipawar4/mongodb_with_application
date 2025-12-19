@@ -1,0 +1,22 @@
+body {
+  min-height: 100vh;
+}
+
+.card {
+  border-radius: 0.75rem;
+}
+
+.table > :not(caption) > * > * {
+  vertical-align: middle;
+}
+
+.btn-outline-primary,
+.btn-outline-danger {
+  border-width: 1px;
+}
+
+.toast {
+  min-width: 260px;
+}
+
+

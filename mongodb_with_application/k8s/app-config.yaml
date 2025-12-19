@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  MONGO_HOST: mongo-internal-svc
+  MONGO_PORT: "27017"
+  MONGO_DB: k8s_app
+
+

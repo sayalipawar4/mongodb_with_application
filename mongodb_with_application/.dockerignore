@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+npm-debug.log
+
+# Git
+.git
+.gitignore
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Kubernetes manifests (not needed in container)
+k8s/
+
+# Documentation
+README.md
+*.md
+
+# Environment files (use K8s secrets/configmaps instead)
+.env
+.env.*
+
+# Docker files
+Dockerfile
+docker-compose*.yml
+.dockerignore
+

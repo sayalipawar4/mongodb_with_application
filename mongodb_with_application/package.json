@@ -1,0 +1,21 @@
+{
+  "name": "mongodb-k8s-app",
+  "version": "1.0.0",
+  "description": "Sample Node.js CRUD app with MongoDB and Kubernetes manifests",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mongoose": "^8.7.0",
+    "morgan": "^1.10.0"
+  }
+}
+
+
